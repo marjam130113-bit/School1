@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Новости и события — МБОУ СОШ № 20</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="/" class="logo"><span class="logo__mark">20</span><span class="logo__text"><span class="logo__title">МБОУ СОШ № 20</span><span class="logo__sub">Муниципальная школа</span></span></a>
+    <button class="burger" aria-label="Меню" aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')==='false'); document.getElementById('main-nav').classList.toggle('is-open')"><span></span><span></span><span></span></button>
+    <nav class="nav" id="main-nav">
+      <ul>
+        <li><a href="./index.html">Главная</a></li>
+        <li><a href="./about.html" aria-current="page">О школе</a></li>
+        <li><a href="./news.html">Новости</a></li>
+        <li><a href="./students.html">Ученикам и родителям</a></li>
+        <li><a href="./contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs"><a href="/">Главная</a> <span>›</span> <span>Новости</span></nav>
+    <h1>Новости и события</h1>
+    <p>Всё, что происходит в жизни нашей школы: достижения, мероприятия, объявления.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <!-- ФИЛЬТРЫ -->
+    <div class="news-filter" role="tablist" aria-label="Фильтр новостей">
+      <button class="filter-btn active" data-category="all">Все</button>
+      <button class="filter-btn" data-category="achievements">Достижения</button>
+      <button class="filter-btn" data-category="events">События</button>
+      <button class="filter-btn" data-category="education">Обучение</button>
+      <button class="filter-btn" data-category="announcements">Объявления</button>
+    </div>
+
+    <!-- КАРТОЧКИ НОВОСТЕЙ -->
+    <div class="news-grid" id="news-grid">
+      
+      <article class="card" data-category="achievements">
+        <div class="card__img">🏆</div>
+        <div class="card__body">
+          <span class="card__tag">Достижения</span>
+          <time class="card__date" datetime="2026-11-22">22 ноября 2026</time>
+          <h3 class="card__title"><a href="/news-item">Призёры городской олимпиады по математике</a></h3>
+          <p class="card__excerpt">Три ученика 9–11 классов заняли призовые места.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="events">
+        <div class="card__img">🎭</div>
+        <div class="card__body">
+          <span class="card__tag">События</span>
+          <time class="card__date" datetime="2026-11-18">18 ноября 2026</time>
+          <h3 class="card__title"><a href="/news-item">Театральный фестиваль «Весна талантов»</a></h3>
+          <p class="card__excerpt">Постановки учеников 5–10 классов. Вход свободный.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="education">
+        <div class="card__img">📖</div>
+        <div class="card__body">
+          <span class="card__tag">Обучение</span>
+          <time class="card__date" datetime="2026-11-15">15 ноября 2026</time>
+          <h3 class="card__title"><a href="/news-item">Набор в кружок робототехники</a></h3>
+          <p class="card__excerpt">Занятия по вторникам и четвергам. Запись через электронный дневник.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="events">
+        <div class="card__img">🎨</div>
+        <div class="card__body">
+          <span class="card__tag">События</span>
+          <time class="card__date" datetime="2026-11-10">10 ноября 2026</time>
+          <h3 class="card__title"><a href="/news-item">Выставка детских работ «Осенняя палитра»</a></h3>
+          <p class="card__excerpt">В холле школы открыта выставка рисунков и поделок.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="achievements">
+        <div class="card__img">⚽</div>
+        <div class="card__body">
+          <span class="card__tag">Достижения</span>
+          <time class="card__date" datetime="2026-11-05">5 ноября 2026</time>
+          <h3 class="card__title"><a href="/news-item">Победа в районных соревнованиях по футболу</a></h3>
+          <p class="card__excerpt">Наша сборная заняла первое место среди школ района.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="announcements">
+        <div class="card__img">📢</div>
+        <div class="card__body">
+          <span class="card__tag">Объявления</span>
+          <time class="card__date" datetime="2026-11-01">1 ноября 2026</time>
+          <h3 class="card__title"><a href="/news-item">Родительское собрание для 5–9 классов</a></h3>
+          <p class="card__excerpt">20 ноября в 18:00 в актовом зале. Явка обязательна.</p>
+        </div>
+      </article>
+
+    </div>
+
+    
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div><div class="logo" style="color:#fff"><span class="logo__mark">20</span><span class="logo__text"><span class="logo__title" style="color:#fff">МБОУ СОШ № 20</span><span class="logo__sub" style="color:#94A3B8">Муниципальная школа</span></span></div><p class="footer__about">Образовательная организация.</p></div>
+      <div><h4>Разделы</h4><ul><li><a href="./about.html">О школе</a></li><li><a href="./news.html">Новости</a></li><li><a href="./students.html">Ученикам</a></li></ul></div>
+      <div><h4>Контакты</h4><ul><li>📍 ул. Тельмана, д. 48</li><li>📞 <a href="tel:+70000000000">+7(855)-343-27-98</a></li><li>✉️ <a href="mailto:Shkola-20.Alm@tatar.ru">Shkola-20.Alm@tatar.ru</a></li></ul></div>
+      <div><h4>Режим работы</h4><ul><li>Пн–Пт: 7:30 – 19:00</li><li>Вс: выходной</li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 МБОУ СОШ № 20</span><span><a href="/privacy" style="color:#94A3B8">Политика конфиденциальности</a></span></div>
+  </div>
+</footer>
+
+<!-- JavaScript для фильтрации -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const newsCards = document.querySelectorAll('.card');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        // Убираем активный класс у всех кнопок
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        // Добавляем активный класс текущей кнопке
+        button.classList.add('active');
+
+        const category = button.dataset.category;
+
+        // Фильтруем карточки
+        newsCards.forEach(card => {
+          if (category === 'all' || card.dataset.category === category) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

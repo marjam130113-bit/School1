@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>О школе — МБОУ СОШ № 20</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="/" class="logo" aria-label="На главную">
+      <span class="logo__mark">20</span>
+      <span class="logo__text">
+        <span class="logo__title">МБОУ СОШ № 20</span>
+        <span class="logo__sub">Муниципальная школа</span>
+      </span>
+    </a>
+    <button class="burger" aria-label="Меню" aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')==='false'); document.getElementById('main-nav').classList.toggle('is-open')">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="main-nav">
+      <ul>
+        <li><a href="./index.html">Главная</a></li>
+        <li><a href="./about.html" aria-current="page">О школе</a></li>
+        <li><a href="./news.html">Новости</a></li>
+        <li><a href="./students.html">Ученикам и родителям</a></li>
+        <li><a href="./contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="/">Главная</a> <span>›</span> <span>О школе</span>
+    </nav>
+    <h1>О нашей школе</h1>
+    <p>Более 40 лет мы помогаем детям раскрывать таланты, получать качественные знания и становиться уверенными в себе людьми.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="about-stats">
+      <div class="stat"><div class="stat__value">850+</div><div class="stat__label">учеников</div></div>
+      <div class="stat"><div class="stat__value">64</div><div class="stat__label">педагога</div></div>
+      <div class="stat"><div class="stat__value">42</div><div class="stat__label">года опыта</div></div>
+      <div class="stat"><div class="stat__value">98%</div><div class="stat__label">поступают в вузы</div></div>
+    </div>
+
+    <div class="about-content">
+      <div>
+        <h2>Наша миссия</h2>
+        <p>МБОУ СОШ № 20 — это современное образовательное пространство, где каждый ученик получает возможность раскрыть свои способности.</p>
+        <p>Мы сочетаем классические традиции российского образования с современными методиками и технологиями, создаём среду, в которой интересно учиться и работать.</p>
+      </div>
+      <div>
+        <h2>Наши ценности</h2>
+        <p><strong>Уважение</strong> — к личности ученика, к мнению родителей, к труду педагога.</p>
+        <p><strong>Качество</strong> — мы стремимся к высоким результатам в учёбе и воспитании.</p>
+        <p><strong>Развитие</strong> — поддерживаем инициативы учеников и педагогов.</p>
+        <p><strong>Безопасность</strong> — комфортная и доброжелательная атмосфера в школе.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- АДМИНИСТРАЦИЯ -->
+<section style="background:#fff">
+  <div class="container">
+    <h2 class="section__title" style="margin-bottom:8px">Администрация школы</h2>
+    <p style="color:var(--c-muted);margin-bottom:32px">Руководство и ключевые специалисты</p>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-card__avatar">👤</div>
+        <div class="team-card__name">Галанина Светлана Леонидовна</div>
+        <div class="team-card__role">Директор школы</div>
+      </div>
+      <div class="team-card">
+        <div class="team-card__avatar">👤</div>
+        <div class="team-card__name">Митянина Елена Владимировна</div>
+        <div class="team-card__role">Зам. директора по УР</div>
+      </div>
+      <div class="team-card">
+        <div class="team-card__avatar">👤</div>
+        <div class="team-card__name">Милослова Анна Михайловна</div>
+        <div class="team-card__role">Зам. директора по ВР</div>
+      </div>
+      <div class="team-card">
+        <div class="team-card__avatar">👤</div>
+        <div class="team-card__name">Панченко Елена Петровна</div>
+        <div class="team-card__role">Педагог-психолог</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ПЕДАГОГИЧЕСКИЙ СОСТАВ -->
+<section>
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <h2 class="section__title" style="margin-bottom:8px">Педагогический состав</h2>
+        <p style="color:var(--c-muted)">64 квалифицированных педагога — гордость нашей школы</p>
+      </div>
+    </div>
+
+    <!-- Фильтр по предметам -->
+    <div class="teachers-filter" role="tablist" aria-label="Фильтр по предметам">
+      <button class="filter-btn active" data-filter="all">Все</button>
+      <button class="filter-btn" data-filter="math">Математика</button>
+      <button class="filter-btn" data-filter="rus">Русский язык</button>
+      <button class="filter-btn" data-filter="lit">Литература</button>
+      <button class="filter-btn" data-filter="hist">История</button>
+      <button class="filter-btn" data-filter="bio">Биология</button>
+      <button class="filter-btn" data-filter="phys">Физика</button>
+      <button class="filter-btn" data-filter="eng">Английский язык</button>
+      <button class="filter-btn" data-filter="prim">Начальные классы</button>
+    </div>
+
+    <!-- Карточки педагогов -->
+    <div class="teachers-grid">
+
+      <article class="teacher-card" data-subject="math">
+        <div class="teacher-card__avatar">👩‍🏫</div>
+        <div class="teacher-card__name">Галстян Маргарита Мгеровна</div>
+        <div class="teacher-card__subject">Математика · 10–11 классы</div>
+        <div class="teacher-card__badges">
+          <span class="badge badge--category">Нет квалификационной категории</span>
+        </div>
+      </article>
+
+      <article class="teacher-card" data-subject="rus">
+        <div class="teacher-card__avatar">👩‍🏫</div>
+        <div class="teacher-card__name">Микаилова Лейля Фаридовна</div>
+        <div class="teacher-card__subject">Русский язык · 5–11 классы</div>
+        <div class="teacher-card__badges">
+          <span class="badge badge--category">Первая квалификационная категория</span>
+          <span class="badge badge--award">Стаж 16 лет</span>
+        </div>
+        <p class="teacher-card__desc">Благодарственное письмо за активное участие в семинарах и высокий профессионализм в рамках работы ММО учителей русского языка и литературы Альметьевского муниципального района
+        </p>
+
+      </article>
+
+      <article class="teacher-card" data-subject="lit">
+        <div class="teacher-card__avatar">👨‍🏫</div>
+        <div class="teacher-card__name">Захарова Елена Владимировна</div>
+        <div class="teacher-card__subject">Литература · 8–11 классы</div>
+        <div class="teacher-card__badges">
+          <span class="badge badge--category">Высшая квалификационная категория</span>
+          <span class="badge badge--experience">Стаж 24 года</span>
+        </div>
+        <p class="teacher-card__desc">Благодарственное письмо за подготовку победителя в региональной научно-практической конференции "Молодые нефтяники",г.Альметьевск,2019г,2020</p>
+
+      </article>
+
+      <article class="teacher-card" data-subject="eng">
+        <div class="teacher-card__avatar">👩‍🏫</div>
+        <div class="teacher-card__name">Куничева Гульнара Миннияровна</div>
+        <div class="teacher-card__subject">Английский язык · 2–11 классы</div>
+        <div class="teacher-card__badges">
+          <span class="badge badge--category">Высшая квалификационная категория</span>
+          <span class="badge badge--experience">Стаж 25 лет</span>
+        </div>
+
+      </article>
+
+      <article class="teacher-card" data-subject="hist">
+        <div class="teacher-card__avatar">👨‍🏫</div>
+        <div class="teacher-card__name">Муллабаева Равиля Рамзаевна</div>
+        <div class="teacher-card__subject">История и обществознание</div>
+        <div class="teacher-card__badges">
+          <span class="badge badge--category">Первая квалификационная категория</span>
+          <span class="badge badge--award">Стаж 8 лет</span>
+        </div>
+
+      </article>
+
+      <article class="teacher-card" data-subject="bio">
+        <div class="teacher-card__avatar">👩‍🏫</div>
+        <div class="teacher-card__name">Кашапова Ольга Евгеньевна</div>
+        <div class="teacher-card__subject">Биология и химия  6–11 классы</div>
+        <div class="teacher-card__badges">
+          <span class="badge badge--category">Первая квалификационная категория</span>
+          <span class="badge badge--experience">Стаж 32 года</span>
+        </div>
+      </article>
+
+      <article class="teacher-card" data-subject="phys">
+        <div class="teacher-card__avatar">👨‍🏫</div>
+        <div class="teacher-card__name">Хамитова Галина Дмитриевна</div>
+        <div class="teacher-card__subject">Физика и информатика</div>
+        <div class="teacher-card__badges">
+          <span class="badge badge--category">Первая квалификационная категория</span>
+          <span class="badge badge--experience">Стаж 29 лет</span>
+        </div>
+        <p class="teacher-card__desc">Почетная грамота Министерства образования и науки РТ 2022</p>
+
+      </article>
+
+      <article class="teacher-card" data-subject="prim">
+        <div class="teacher-card__avatar">👩‍🏫</div>
+        <div class="teacher-card__name">Арзютова Мария Ивановна</div>
+        <div class="teacher-card__subject">Начальные классы · 3 «А»</div>
+        <div class="teacher-card__badges">
+          <span class="badge badge--category">Высшая квалификационная категория</span>
+          <span class="badge badge--award">Стаж 37 лет</span>
+        </div>
+        <p class="teacher-card__desc">Юбилейный знак "60-летие города Альметьевска"</p>
+
+      </article>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="logo" style="color:#fff">
+          <span class="logo__mark">20</span>
+          <span class="logo__text">
+            <span class="logo__title" style="color:#fff">МБОУ СОШ № 20</span>
+            <span class="logo__sub" style="color:#94A3B8">Муниципальная школа</span>
+          </span>
+        </div>
+        <p class="footer__about">Образовательная организация, реализующая программы начального, основного и среднего общего образования.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="./about.html">О школе</a></li>
+          <li><a href="./news.html">Новости</a></li>
+          <li><a href="./students.html">Ученикам</a></li>
+
+        </ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li>📍 ул. Тельмана, д. 48</li>
+          <li>📞 <a href="tel:+70000000000">+7(855)-343-27-98</a></li>
+          <li>✉️ <a href="mailto:Shkola-20.Alm@tatar.ru">Shkola-20.Alm@tatar.ru</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Режим работы</h4>
+        <ul>
+          <li>Пн–Пт: 7:30 – 19:00</li>
+          <li>Вс: выходной</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 МБОУ СОШ № 20</span>
+      <span><a href="/privacy" style="color:#94A3B8">Политика конфиденциальности</a></span>
+    </div>
+  </div>
+</footer>
+<script>
+  document.querySelectorAll('.teachers-filter .filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      // Активная кнопка
+      document.querySelectorAll('.teachers-filter .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      // Фильтрация карточек
+      const filter = btn.dataset.filter;
+      document.querySelectorAll('.teacher-card').forEach(card => {
+        if (filter === 'all' || card.dataset.subject === filter) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+</script>
+</body>
+</html>

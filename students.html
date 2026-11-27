@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ученикам и родителям — МБОУ СОШ № 20</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="/" class="logo"><span class="logo__mark">20</span><span class="logo__text"><span class="logo__title">МБОУ СОШ № 20</span><span class="logo__sub">Муниципальная школа</span></span></a>
+    <button class="burger" aria-label="Меню" aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')==='false'); document.getElementById('main-nav').classList.toggle('is-open')"><span></span><span></span><span></span></button>
+    <nav class="nav" id="main-nav">
+      <ul>
+        <li><a href="./index.html">Главная</a></li>
+        <li><a href="./about.html" aria-current="page">О школе</a></li>
+        <li><a href="./news.html">Новости</a></li>
+        <li><a href="./students.html">Ученикам и родителям</a></li>
+        <li><a href="./contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs"><a href="/">Главная</a> <span>›</span> <span>Ученикам и родителям</span></nav>
+    <h1>Ученикам и родителям</h1>
+    <p>Полезные материалы, электронные сервисы и важная информация для учебного процесса.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    
+    <!-- РАБОТАЮЩИЕ ТАБЫ -->
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="all" role="tab">Всё</button>
+      <button class="tab" data-tab="schedule" role="tab">Расписание</button>
+      <button class="tab" data-tab="services" role="tab">Электронные сервисы</button>
+      <button class="tab" data-tab="materials" role="tab">Учебные материалы</button>
+      <button class="tab" data-tab="support" role="tab">Поддержка</button>
+    </div>
+
+    <!-- РАСПИСАНИЕ -->
+    <div class="tab-content" data-content="schedule">
+      <div class="info-block">
+        <h3>📅 Расписание звонков на 2026–2027 учебный год</h3>
+        <p style="color:var(--c-muted);margin-bottom:16px">Актуальное расписание обновляется еженедельно. Последнее обновление: 20 ноября 2026.</p>
+        
+        <div class="docs-list" style="margin-top:20px">
+          <div class="doc-item">
+            <div class="doc-item__icon xls">XLS</div>
+            <div class="doc-item__info">
+              <div class="doc-item__title">Расписание звонков</div>
+              <div class="doc-item__meta">XLSX · 45 КБ · обновлено 20.11.2026</div>
+            </div>
+            <a href="docs-files/raspisanie-1-4.jpe" class="doc-item__download" download>Скачать</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ЭЛЕКТРОННЫЕ СЕРВИСЫ -->
+    <div class="tab-content" data-content="services">
+      <div class="info-block">
+        <h3>💻 Электронные сервисы</h3>
+        <p style="color:var(--c-muted);margin-bottom:16px">Все электронные ресурсы, используемые в школе.</p>
+        
+        <div class="quick-grid" style="margin-top:20px">
+          <a href="https://dnevnik.ru" target="_blank" rel="noopener" class="quick">
+            <div class="quick__icon">📔</div>
+            <div class="quick__title">Электронный дневник</div>
+            <div class="quick__desc">Дневник.ру — оценки, домашние задания, расписание</div>
+          </a>
+          
+          <a href="#" class="quick">
+            <div class="quick__icon">📚</div>
+            <div class="quick__title">Электронная библиотека</div>
+            <div class="quick__desc">Учебники, пособия, дополнительная литература</div>
+          </a>
+          
+          <a href="https://www.gosuslugi.ru" target="_blank" rel="noopener" class="quick">
+            <div class="quick__icon">🏛️</div>
+            <div class="quick__title">Госуслуги</div>
+            <div class="quick__desc">Запись в 1 класс, справки, заявления</div>
+          </a>
+          
+          <a href="#" class="quick">
+            <div class="quick__icon">👤</div>
+            <div class="quick__title">Личный кабинет ученика</div>
+            <div class="quick__desc">Портфолио, достижения, расписание консультаций</div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- УЧЕБНЫЕ МАТЕРИАЛЫ -->
+    <div class="tab-content" data-content="materials">
+      <div class="info-block">
+        <h3>📚 Учебные материалы</h3>
+        <p style="color:var(--c-muted);margin-bottom:16px">Все необходимые материалы для учёбы.</p>
+        
+        <div class="docs-list" style="margin-top:20px">
+          <div class="doc-item">
+            <div class="doc-item__icon pdf">PDF</div>
+            <div class="doc-item__info">
+              <div class="doc-item__title">Список учебников на 2026–2027 учебный год</div>
+              <div class="doc-item__meta">PDF · 1,2 МБ · от 01.09.2026</div>
+            </div>
+            <a href="docs-files/uchebniki-2026.pdf" class="doc-item__download" download>Скачать</a>
+          </div>
+          
+          <div class="doc-item">
+            <div class="doc-item__icon pdf">PDF</div>
+            <div class="doc-item__info">
+              <div class="doc-item__title">Рабочие программы по предметам (5–9 классы)</div>
+              <div class="doc-item__meta">PDF · 3,4 МБ · от 01.09.2026</div>
+            </div>
+            <a href="docs-files/programmy-5-9.pdf" class="doc-item__download" download>Скачать</a>
+          </div>
+          
+          <div class="doc-item">
+            <div class="doc-item__icon pdf">PDF</div>
+            <div class="doc-item__info">
+              <div class="doc-item__title">Рабочие программы по предметам (10–11 классы)</div>
+              <div class="doc-item__meta">PDF · 2,8 МБ · от 01.09.2026</div>
+            </div>
+            <a href="docs-files/programmy-10-11.pdf" class="doc-item__download" download>Скачать</a>
+          </div>
+          
+          <div class="doc-item">
+            <div class="doc-item__icon pdf">PDF</div>
+            <div class="doc-item__info">
+              <div class="doc-item__title">Методические рекомендации для подготовки к ОГЭ</div>
+              <div class="doc-item__meta">PDF · 890 КБ · от 15.10.2026</div>
+            </div>
+            <a href="docs-files/oge-recommendations.pdf" class="doc-item__download" download>Скачать</a>
+          </div>
+          
+          <div class="doc-item">
+            <div class="doc-item__icon pdf">PDF</div>
+            <div class="doc-item__info">
+              <div class="doc-item__title">Методические рекомендации для подготовки к ЕГЭ</div>
+              <div class="doc-item__meta">PDF · 1,1 МБ · от 15.10.2026</div>
+            </div>
+            <a href="docs-files/ege-recommendations.pdf" class="doc-item__download" download>Скачать</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ПОДДЕРЖКА -->
+    <div class="tab-content" data-content="support">
+      <div class="info-block">
+        <h3>🧠 Психологическая поддержка</h3>
+        <p>Педагог-психолог школы <strong>Панченко Елена Петровна</strong> помогает ученикам и родителям в сложных ситуациях.</p>
+        
+        <div style="background:#EFF6FF;border-left:4px solid var(--c-primary);padding:16px;border-radius:8px;margin:16px 0">
+          <strong>📅 График приёма:</strong><br>
+          Вторник, четверг: 14:00 – 17:00<br>
+          Кабинет 204 (второй этаж)<br>
+          <strong>Запись по телефону:</strong> +7(855)-343-27-98 (доб. 204)
+        </div>
+        
+        <form class="contact-form" style="margin-top:24px;padding:24px" onsubmit="event.preventDefault(); alert('Спасибо! Мы свяжемся с вами для подтверждения записи.');">
+          <h4 style="font-size:18px;margin-bottom:16px">Записаться на консультацию</h4>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="parent-name">Ваше имя *</label>
+              <input type="text" id="parent-name" required>
+            </div>
+            <div class="form-field">
+              <label for="child-class">Класс ребёнка</label>
+              <input type="text" id="child-class" placeholder="Например: 7 А">
+            </div>
+            <div class="form-field">
+              <label for="contact-phone">Телефон *</label>
+              <input type="tel" id="contact-phone" required>
+            </div>
+            <div class="form-field">
+              <label for="preferred-date">Желаемая дата</label>
+              <input type="date" id="preferred-date">
+            </div>
+            <div class="form-field full">
+              <label for="consultation-topic">Тема обращения</label>
+              <textarea id="consultation-topic" rows="3" placeholder="Кратко опишите вопрос..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary" style="background:var(--c-primary);color:#fff">Записаться</button>
+        </form>
+      </div>
+      
+      <div class="info-block">
+        <h3>🍽️ Питание</h3>
+        <p>Горячее питание предоставляется ученикам 1–4 классов <strong>бесплатно</strong>. Для остальных — по льготной стоимости.</p>
+        
+        <div class="docs-list" style="margin-top:20px">
+          <div class="doc-item">
+            <div class="doc-item__icon pdf">PDF</div>
+            <div class="doc-item__info">
+              <div class="doc-item__title">Меню на неделю (20–24 ноября 2026)</div>
+              <div class="doc-item__meta">PDF · 340 КБ · обновлено 18.11.2026</div>
+            </div>
+            <a href="docs-files/menu-week.pdf" class="doc-item__download" download>Скачать</a>
+          </div>
+          
+          <div class="doc-item">
+            <div class="doc-item__icon doc">DOC</div>
+            <div class="doc-item__info">
+              <div class="doc-item__title">Заявка на льготное питание</div>
+              <div class="doc-item__meta">DOCX · 120 КБ</div>
+            </div>
+            <a href="docs-files/zayavka-lgotnoe-pitanie.docx" class="doc-item__download" download>Скачать</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="info-block">
+        <h3>❓ Часто задаваемые вопросы</h3>
+        
+        <details style="margin-bottom:12px;padding:16px;background:var(--c-bg);border-radius:8px;cursor:pointer">
+          <summary style="font-weight:600;margin-bottom:8px">Как получить доступ к электронному дневнику?</summary>
+          <p style="color:var(--c-muted);margin-top:8px">Логин и пароль выдаются классным руководителем в начале учебного года. Если вы забыли данные, обратитесь к классному руководителю или в секретариат школы (каб. 101).</p>
+        </details>
+        
+        <details style="margin-bottom:12px;padding:16px;background:var(--c-bg);border-radius:8px;cursor:pointer">
+          <summary style="font-weight:600;margin-bottom:8px">Как записать ребёнка в кружки и секции?</summary>
+          <p style="color:var(--c-muted);margin-top:8px">Список кружков и расписание доступны в разделе «Расписание». Запись происходит через классного руководителя или непосредственно у педагога дополнительного образования.</p>
+        </details>
+        
+        <details style="margin-bottom:12px;padding:16px;background:var(--c-bg);border-radius:8px;cursor:pointer">
+          <summary style="font-weight:600;margin-bottom:8px">Куда обращаться по вопросам питания?</summary>
+          <p style="color:var(--c-muted);margin-top:8px">По вопросам организации питания обращайтесь к заместителю директора по АХЧ Сидоровой Ольге Петровне (каб. 105, тел. доб. 105) или к классному руководителю.</p>
+        </details>
+        
+        <details style="padding:16px;background:var(--c-bg);border-radius:8px;cursor:pointer">
+          <summary style="font-weight:600;margin-bottom:8px">Как получить справку для освобождения от физкультуры?</summary>
+          <p style="color:var(--c-muted);margin-top:8px">Медицинская справка предоставляется в кабинет медицинского работника (каб. 102) или классному руководителю. На основании справки ученик освобождается от занятий на указанный период.</p>
+        </details>
+      </div>
+    </div>
+
+    <!-- КОНТЕНТ ДЛЯ ВКЛАДКИ "ВСЁ" -->
+    <div class="tab-content" data-content="all">
+      <div class="info-block">
+        <h3>📅 Расписание звонков</h3>
+        <p style="color:var(--c-muted);margin-bottom:12px">Актуальное расписание на 2026–2027 учебный год.</p>
+        <ul style="padding-left:20px">
+          <li><a href="#" onclick="document.querySelector('[data-tab=schedule]').click(); return false;">Расписание звонков</a></li>
+         
+        </ul>
+      </div>
+
+      <div class="info-block">
+        <h3>💻 Электронные сервисы</h3>
+        <ul style="padding-left:20px">
+          <li><a href="https://dnevnik.ru" target="_blank">Электронный дневник (Дневник.ру)</a></li>
+          <li><a href="#" onclick="document.querySelector('[data-tab=services]').click(); return false;">Электронная библиотека школы</a></li>
+          <li><a href="https://www.gosuslugi.ru" target="_blank">Портал «Госуслуги» — запись в 1 класс</a></li>
+          <li><a href="#" onclick="document.querySelector('[data-tab=services]').click(); return false;">Личный кабинет ученика</a></li>
+        </ul>
+      </div>
+
+      <div class="info-block">
+        <h3>📚 Учебные материалы</h3>
+        <ul style="padding-left:20px">
+          <li><a href="#" onclick="document.querySelector('[data-tab=materials]').click(); return false;">Список учебников на 2026–2027 год</a></li>
+          <li><a href="#" onclick="document.querySelector('[data-tab=materials]').click(); return false;">Рабочие программы по предметам</a></li>
+          <li><a href="#" onclick="document.querySelector('[data-tab=materials]').click(); return false;">Методические рекомендации для подготовки к ОГЭ и ЕГЭ</a></li>
+        </ul>
+      </div>
+
+      <div class="info-block">
+        <h3>🧠 Психологическая поддержка</h3>
+        <p>Педагог-психолог школы Панченко Елена Петровна принимает по вторникам и четвергам с 14:00 до 17:00 (каб. 204).</p>
+        <ul style="padding-left:20px">
+          <li><a href="#" onclick="document.querySelector('[data-tab=support]').click(); return false;">Записаться на консультацию</a></li>
+          <li><strong>Телефон доверия:</strong> 8-800-2000-122 (бесплатно)</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div><div class="logo" style="color:#fff"><span class="logo__mark">20</span><span class="logo__text"><span class="logo__title" style="color:#fff">МБОУ СОШ № 20</span><span class="logo__sub" style="color:#94A3B8">Муниципальная школа</span></span></div><p class="footer__about">Образовательная организация.</p></div>
+      <div><h4>Разделы</h4><ul><li><a href="/about">О школе</a></li><li><a href="/news">Новости</a></li><li><a href="/students">Ученикам</a></li></ul></div>
+      <div><h4>Контакты</h4><ul><li>📍 ул. Тельмана, д. 48</li><li>📞 <a href="tel:+70000000000">+7(855)-343-27-98</a></li><li>✉️ <a href="mailto:Shkola-20.Alm@tatar.ru">Shkola-20.Alm@tatar.ru</a></li></ul></div>
+      <div><h4>Режим работы</h4><ul><li>Пн–Пт: 7:30 – 19:00</li><li>Вс: выходной</li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 МБОУ СОШ № 20</span><span><a href="/privacy" style="color:#94A3B8">Политика конфиденциальности</a></span></div>
+  </div>
+</footer>
+
+<!-- JavaScript для табов -->
+<script>
+  // Переключение табов
+  document.querySelectorAll('.tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      // Убираем активный класс у всех табов
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      // Добавляем активный класс текущему табу
+      tab.classList.add('active');
+      
+      // Скрываем все контенты
+      document.querySelectorAll('.tab-content').forEach(content => {
+        content.style.display = 'none';
+      });
+      
+      // Показываем нужный контент
+      const target = tab.dataset.tab;
+      const content = document.querySelector(`[data-content="${target}"]`);
+      if (content) {
+        content.style.display = 'block';
+      }
+    });
+  });
+  
+  // Инициализация: показываем только "Всё" при загрузке
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.tab-content').forEach(content => {
+      content.style.display = 'none';
+    });
+    document.querySelector('[data-content="all"]').style.display = 'block';
+  });
+</script>
+
+</body>
+</html>

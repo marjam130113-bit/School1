@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты — МБОУ СОШ № 20</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="/" class="logo"><span class="logo__mark">20</span><span class="logo__text"><span class="logo__title">МБОУ СОШ № 20</span><span class="logo__sub">Муниципальная школа</span></span></a>
+    <button class="burger" aria-label="Меню" aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')==='false'); document.getElementById('main-nav').classList.toggle('is-open')"><span></span><span></span><span></span></button>
+    <nav class="nav" id="main-nav">
+      <ul>
+        <li><a href="./index.html">Главная</a></li>
+        <li><a href="./about.html" aria-current="page">О школе</a></li>
+        <li><a href="./news.html">Новости</a></li>
+        <li><a href="./students.html">Ученикам и родителям</a></li>
+        <li><a href="./contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs"><a href="/">Главная</a> <span>›</span> <span>Контакты</span></nav>
+    <h1>Контакты</h1>
+    <p>Свяжитесь с нами любым удобным способом — мы всегда рады ответить на ваши вопросы.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="contacts-grid">
+      <div class="contact-info">
+        <div class="contact-row">
+          <div class="contact-row__icon">📍</div>
+          <div>
+            <div class="contact-row__label">Адрес</div>
+            <div class="contact-row__value">г. Альметьевск, ул. Тельмана, д. 48</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-row__icon">📞</div>
+          <div>
+            <div class="contact-row__label">Телефон</div>
+            <div class="contact-row__value"><a href="tel:+70000000000">(8553) 43-27-98</a></div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-row__icon">✉️</div>
+          <div>
+            <div class="contact-row__label">Электронная почта</div>
+            <div class="contact-row__value"><a href="mailto:Shkola-20.Alm@tatar.ru">Shkola-20.Alm@tatar.ru</a></div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-row__icon">🕐</div>
+          <div>
+            <div class="contact-row__label">Режим работы</div>
+            <div class="contact-row__value">Пн–Пт: 7:30 – 19:00<br>Вс: выходной</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-placeholder" aria-label="Карта">
+        🗺️ Здесь будет карта (Яндекс / Google / 2ГИС)
+      </div>
+    </div>
+
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('Спасибо! Ваше сообщение отправлено.');">
+      <h3>Напишите нам</h3>
+      <p>Заполните форму, и мы свяжемся с вами в течение рабочего дня.</p>
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="name">Ваше имя *</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-field">
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" name="phone">
+        </div>
+        <div class="form-field">
+          <label for="subject">Тема обращения</label>
+          <input type="text" id="subject" name="subject">
+        </div>
+        <div class="form-field full">
+          <label for="message">Сообщение *</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+      </div>
+      <div class="form-consent">
+        Нажимая «Отправить», вы соглашаетесь с <a href="/privacy">политикой обработки персональных данных</a>.
+      </div>
+      <button type="submit" class="btn btn--primary" style="background:var(--c-primary);color:#fff">Отправить сообщение</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div><div class="logo" style="color:#fff"><span class="logo__mark">20</span><span class="logo__text"><span class="logo__title" style="color:#fff">МБОУ СОШ № 20</span><span class="logo__sub" style="color:#94A3B8">Муниципальная школа</span></span></div><p class="footer__about">Образовательная организация.</p></div>
+      <div><h4>Разделы</h4><ul><li><a href="./about.html">О школе</a></li><li><a href="./news.html">Новости</a></li><li><a href="./students.html">Ученикам</a></li></ul></div>
+      <div><h4>Контакты</h4><ul><li>📍 ул. Тельмана, д. 48</li><li>📞 <a href="tel:+70000000000">+7(855)-343-27-98</a></li><li>✉️ <a href="mailto:Shkola-20.Alm@tatar.ru">Shkola-20.Alm@tatar.ru</a></li></ul></div>
+      <div><h4>Режим работы</h4><ul><li>Пн–Пт: 7:30 – 19:00</li><li>Вс: выходной</li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 МБОУ СОШ № 20</span><span><a href="/privacy" style="color:#94A3B8">Политика конфиденциальности</a></span></div>
+  </div>
+</footer>
+
+</body>
+</html>

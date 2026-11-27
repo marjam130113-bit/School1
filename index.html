@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>МБОУ СОШ № 20 — Официальный сайт</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container header__inner">
+    <a href="/" class="logo" aria-label="МБОУ СОШ № 20 — на главную">
+      <span class="logo__mark">20</span>
+      <span class="logo__text">
+        <span class="logo__title">МБОУ СОШ № 20</span>
+        <span class="logo__sub">Муниципальная школа</span>
+      </span>
+    </a>
+
+    <button class="burger" aria-label="Меню" aria-expanded="false" aria-controls="main-nav" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')==='false'); document.getElementById('main-nav').classList.toggle('is-open')">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="main-nav" aria-label="Главная навигация">
+      <ul>
+        <li><a href="./index.html">Главная</a></li>
+        <li><a href="./about.html" aria-current="page">О школе</a></li>
+        <li><a href="./news.html">Новости</a></li>
+        <li><a href="./students.html">Ученикам и родителям</a></li>
+        <li><a href="./contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero__inner">
+    <span class="hero__badge">📚 Приём в 1 класс 2027 — открыт</span>
+    <h1>Знания, которые открывают двери</h1>
+    <p>МБОУ СОШ № 20 — современная школа с сильными педагогами, комфортной средой и вниманием к каждому ученику. Мы учим думать, творить и дружить.</p>
+    <div class="hero__actions">
+      <a href="./about.html" class="btn btn--primary">Узнать о школе →</a>
+      <a href="./contacts.html" class="btn btn--ghost">Связаться с нами</a>
+    </div>
+  </div>
+</section>
+
+<!-- ALERTS -->
+<div class="container">
+  <div class="alert" role="alert">
+    <div class="alert__icon" aria-hidden="true">!</div>
+    <div>
+      <div class="alert__title">Важное объявление</div>
+      <div class="alert__text">28 ноября в школе пройдёт день открытых дверей для будущих первоклассников и их родителей. Начало в 18:00, актовый зал.</div>
+    </div>
+  </div>
+</div>
+          
+<!-- NEWS -->
+<section>
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">Новости и события</h2>
+      <a href="./news.html" class="section__link">Все новости →</a>
+    </div>
+    <div class="news-grid">
+      <article class="card">
+        <div class="card__img" aria-hidden="true">🏆</div>
+        <div class="card__body">
+          <span class="card__tag">Достижения</span>
+          <time class="card__date" datetime="2026-11-22">22 ноября 2026</time>
+          <h3 class="card__title"><a href="/news/1">Наши ученики — призёры городской олимпиады по математике</a></h3>
+          <p class="card__excerpt">Три ученика 9–11 классов заняли призовые места и получили дипломы I и II степени.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__img" aria-hidden="true">🎭</div>
+        <div class="card__body">
+          <span class="card__tag">События</span>
+          <time class="card__date" datetime="2026-11-18">18 ноября 2026</time>
+          <h3 class="card__title"><a href="/news/2">Школьный театральный фестиваль «Весна талантов»</a></h3>
+          <p class="card__excerpt">Приглашаем родителей и гостей на постановки учеников 5–10 классов. Вход свободный.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__img" aria-hidden="true">📖</div>
+        <div class="card__body">
+          <span class="card__tag">Обучение</span>
+          <time class="card__date" datetime="2026-11-15">15 ноября 2026</time>
+          <h3 class="card__title"><a href="/news/3">Открыт набор в кружок робототехники</a></h3>
+          <p class="card__excerpt">Занятия по вторникам и четвергам. Запись через электронный дневник или у классного руководителя.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK LINKS -->
+<section style="background:#fff">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">Полезные разделы</h2>
+    </div>
+    <div class="quick-grid">
+      <a href="./students.html" class="quick">
+        <div class="quick__icon">🎓</div>
+        <div class="quick__title">Ученикам и родителям</div>
+        <div class="quick__desc">Расписание, электронные сервисы, советы психолога.</div>
+      </a>
+      <a href="./docs.html" class="quick">
+        <div class="quick__icon">📄</div>
+        <div class="quick__title">Документы</div>
+        <div class="quick__desc">Устав, лицензии, локальные акты — просмотр и скачивание.</div>
+      </a>
+      <a href="./contacts.html" class="quick">
+        <div class="quick__icon">📍</div>
+        <div class="quick__title">Контакты</div>
+        <div class="quick__desc">Адрес, телефон, электронная почта и карта проезда.</div>
+      </a>
+      <a href="./about.html" class="quick">
+        <div class="quick__icon">🏫</div>
+        <div class="quick__title">О школе</div>
+        <div class="quick__desc">История, администрация, педагоги и наши достижения.</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="logo" style="color:#fff">
+          <span class="logo__mark">20</span>
+          <span class="logo__text">
+            <span class="logo__title" style="color:#fff">МБОУ СОШ № 20</span>
+            <span class="logo__sub" style="color:#94A3B8">Муниципальная школа</span>
+          </span>
+        </div>
+        <p class="footer__./about.html">Образовательная организация, реализующая программы начального, основного и среднего общего образования.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="./about.html">О школе</a></li>
+          <li><a href="./news.html">Новости</a></li>
+          <li><a href="./students.html">Ученикам</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li>📍 ул. Тельмана, д. 48</li>
+          <li>📞 <a href="tel:+70000000000">+7(855)-343-27-98</a></li>
+          <li>✉️ <a href="mailto:Shkola-20.Alm@tatar.ru">Shkola-20.Alm@tatar.ru</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Режим работы</h4>
+        <ul>
+          <li>Пн–Пт: 7:30 – 19:00</li>
+          <li>Вс: выходной</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 МБОУ СОШ № 20. Все права защищены.</span>
+      <span><a href="/privacy" style="color:#94A3B8">Политика конфиденциальности</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
